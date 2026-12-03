@@ -914,4 +914,8 @@ LeetCode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0322-coin-change](https://github.com/charan0003/Leetcode-Solutions/tree/main/0322-coin-change/) | Medium |
+## Manacher
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/charan0003/Leetcode-Solutions/tree/main/0005-longest-palindromic-substring/) | Medium |
 <!---LeetCode Topics End-->
