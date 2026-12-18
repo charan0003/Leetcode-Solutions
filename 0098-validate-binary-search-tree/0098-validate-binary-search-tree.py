@@ -5,7 +5,7 @@
 #         self.left = left
 #         self.right = right
 class Solution:
-    def isValidBST(self, root: Optional[TreeNode]) -> bool:
+    def isValidBST(self, root: TreeNode | None) -> bool:
         def valid(node, left, right):
             if not node:
                 return True
@@ -14,8 +14,8 @@ class Solution:
                 return False
 
             return (
-                valid(node.left, left, node.val) and
-                valid(node.right, node.val, right)
+                valid(node.left, left, node.val)
+                and valid(node.right, node.val, right)
             )
 
         return valid(root, float("-inf"), float("inf"))
